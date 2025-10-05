@@ -1,0 +1,14 @@
+# Sample edge list (whitespace separated)
+# Format: source target
+# This small graph has two connected components, a hub, and a leaf.
+
+A B
+A C
+A D
+B E
+C F
+D G
+H I
+I J
+J K
+K L
